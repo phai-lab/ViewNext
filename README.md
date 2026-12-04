@@ -11,7 +11,7 @@ ViewNeXt generates novel views that accurately follow target cameras from a few 
 
 ## Code
 
-Code and model weights are coming soon.
+The inference code is on the [main branch](https://github.com/phai-lab/ViewNext) of this repository, the weights on [Hugging Face](https://huggingface.co/Journey9ni/ViewNeXt), and an online demo runs as a [Hugging Face Space](https://huggingface.co/spaces/Journey9ni/ViewNeXt). This branch holds the project page.
 
 ## Citation
 
