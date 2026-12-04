@@ -40,8 +40,8 @@
 
 ## News
 
-- [Dec 3, 2026] The paper is on [arXiv](https://arxiv.org/abs/2612.06207).
-- [Dec 3, 2026] Inference code, the weights of the paper's model and a 6-step distilled model are released.
+- [Dec 4, 2026] Inference code, the weights of the paper's model and a 6-step distilled model are released, with an
+  online [demo](https://huggingface.co/spaces/Journey9ni/ViewNeXt).
 
 ## About
 
