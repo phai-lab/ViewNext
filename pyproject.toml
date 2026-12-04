@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "viewnext"
+dynamic = ["version"]
+description = "Camera-conditioned novel view synthesis (image and video mode) on the frozen MiniMax-H3 video model"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.10"
+# Versions the release was checked with; the lower bounds are what the inference path imports.
+dependencies = [
+    "torch>=2.6",          # checked: 2.10.0 (CUDA 12.8)
+    "torchvision",         # checked: 0.25.0 (imported by diffsynth.core.data)
+    "torchaudio",          # checked: 2.10.0 (imported by the H3 pipeline's audio utilities)
+    "transformers>=5.25,<6",  # checked: 5.25.1 and 5.26.0 (Qwen3-VL text encoder of H3; Gemma 4 captioner)
+    "peft>=0.18",          # checked: 0.22.0 (the adapter's LoRA)
+    "accelerate",          # checked: 1.16.0 (imported by diffsynth.diffusion)
+    "safetensors",         # checked: 0.8.0
+    "einops",              # checked: 0.8.2
+    "modelscope",          # checked: 1.40.3 (imported by diffsynth.core.loader; downloads stay off)
+    "huggingface_hub",     # checked: 2.5.0
+    "imageio[ffmpeg]",     # checked: 2.38.0 (video.mp4)
+    "numpy",
+    "Pillow",
+]
+
+[project.optional-dependencies]
+sift = ["opencv-python-headless>=4.8"]   # near depth from SIFT points between the contexts
+test = ["pytest"]
+
+[project.scripts]
+viewnext = "inference.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["./"]
+include = ["diffsynth", "diffsynth.*", "inference", "inference.*"]
+
+[tool.setuptools.dynamic]
+version = {attr = "diffsynth.version.__version__"}

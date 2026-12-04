@@ -1,0 +1,10 @@
+ViewNeXt inference code
+Copyright 2026 The ViewNeXt authors
+
+This product includes code from DiffSynth-Studio (https://github.com/modelscope/DiffSynth-Studio),
+Copyright ModelScope, licensed under the Apache License, Version 2.0. The files under diffsynth/ are a
+subset of DiffSynth-Studio with modifications for novel view synthesis on MiniMax-H3.
+
+The released adapter weights are applied to MiniMax-H3 (https://huggingface.co/MiniMaxAI/MiniMax-H3), which is
+distributed by MiniMax under the MiniMax-H3 Community License. Those base weights are not part of this repository and
+are not covered by the Apache License of this code; obtain them from MiniMax and follow their license.
