@@ -7,7 +7,7 @@
 <a href="https://phai-lab.github.io/ViewNext/"><img src="https://img.shields.io/badge/Project-Page-2F80ED?logo=googlechrome&logoColor=white" alt="Project page"></a>
 <a href="https://huggingface.co/Journey9ni/ViewNeXt"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Weights-FFD21E" alt="Weights on Hugging Face"></a>
 <a href="https://huggingface.co/spaces/Journey9ni/ViewNeXt"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Demo-FFD21E" alt="Demo on Hugging Face"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/Code-Apache_2.0-3DA639" alt="License: Apache-2.0"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-3DA639" alt="License: Apache-2.0"></a>
 </p>
 
 <p>
@@ -180,8 +180,9 @@ and static scenes of [SpatialVID](https://nju-3dv.github.io/projects/SpatialVID/
 
 ## License
 
-The code is under the Apache License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)). The adapters' license will be
-announced soon. MiniMax-H3 is not included and is governed by the MiniMax-H3 Community License.
+The code and the adapter weights are under the Apache License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)). MiniMax-H3
+is not included and is governed by the MiniMax-H3 Community License, whose terms apply to any use of the adapters
+with it.
 
 ## Citation
 
