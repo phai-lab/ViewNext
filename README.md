@@ -15,7 +15,7 @@
 <a href="https://neutrinoliu.github.io/">Bangya&nbsp;Liu</a><sup>2,3*</sup>,
 <a href="https://nuochen1203.github.io/">Nuo&nbsp;Chen</a><sup>1</sup>,
 <a href="https://haohww.github.io/">Hao&nbsp;Wang</a><sup>1,4</sup>,
-<a href="https://www.linkedin.com/in/bennettbei/">Sisong&nbsp;Bei</a><sup>5</sup>,
+<a href="https://qurini.github.io/">Sisong&nbsp;Bei</a><sup>5</sup>,
 <a href="https://gongxinyuu.github.io/">Xinyu&nbsp;Gong</a><sup>6</sup>,<br>
 <a href="https://profiles.stanford.edu/gordon-wetzstein">Gordon&nbsp;Wetzstein</a><sup>7</sup>,
 <a href="https://www.yipeng.dev/">Yipeng&nbsp;Wang</a><sup>2</sup>,
